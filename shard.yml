@@ -1,0 +1,10 @@
+name: ara3372
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Measurement & Units Visual Builder — builds unit conversions visually: perimeter, area, copies and diagonal at any scale (ARA 3372, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3372:
+    main: src/main.cr
